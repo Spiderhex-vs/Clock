@@ -1,0 +1,12 @@
+# ignore everything
+*
+
+# allow main.py
+!main.py
+
+# allow src folder
+!src/
+!src/**
+
+# allow .gitignore itself (ważne!)
+!.gitignore
